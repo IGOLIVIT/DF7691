@@ -241,3 +241,4 @@ struct GameStatRow: View {
     SettingsView(dataManager: DataManager.shared)
 }
 
+
